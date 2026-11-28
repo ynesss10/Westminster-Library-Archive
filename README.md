@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="6.png" alt="Westminster Library Archive Logo" width="180">
+<img src="Logo%20WestLib.jpg" alt="Westminster Library Archive Logo" width="180">
 
 # Westminster Library Archive
 
