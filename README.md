@@ -1,257 +1,178 @@
-# 🍽️ BiteGo
+<div align="center">
 
-> **Segar. Cepat. Lezat.**  
-> Platform **Pre-Order & Pemesanan Makanan Kantin Sekolah Modern — Bebas Antre.**
+<img src="Logo%20WestLib.jpg" alt="Westminster Library Archive Logo" width="180">
 
-![BiteGo Logo](Logo%20A.jpg)
+# Westminster Library Archive
 
-## 📌 Tentang BiteGo
+### *Melestarikan Arsip, Mempermudah Akses*
 
-**BiteGo** adalah platform pemesanan makanan berbasis web yang dirancang khusus untuk lingkungan kantin sekolah. BiteGo memungkinkan siswa melakukan **pre-order makanan dari dalam kelas sebelum jam istirahat**, memilih jadwal pengambilan, lalu mengambil pesanan melalui **Express Pickup** tanpa perlu mengantre panjang.
+**Sistem perpustakaan digital untuk pengelolaan koleksi, peminjaman, pengembalian, dan pencarian buku.**
 
-BiteGo hadir sebagai solusi untuk mengatasi antrean kantin, keterbatasan waktu istirahat, penjual yang kewalahan, serta ketidakpastian ketersediaan menu.
+[![Status](https://img.shields.io/badge/status-in%20development-7C3AED?style=for-the-badge)](#-status-proyek)
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
 
-## 🎯 Tujuan
-
-- ⏱️ **Efisiensi waktu** — memangkas waktu tunggu siswa dari sekitar 15 menit menjadi kurang dari 2 menit melalui sistem pre-order.
-- 🍳 **Penyiapan makanan lebih teratur** — membantu pedagang memperkirakan jumlah porsi berdasarkan pesanan yang masuk.
-- 🏫 **Digitalisasi sekolah** — mendukung terciptanya ekosistem **Smart Canteen** yang modern, tertib, higienis, dan ramah pengguna.
-
-## 👥 Target Pengguna
-
-### 👨‍🎓 Siswa & Guru
-Dapat memesan makanan lebih awal dari kelas dan mengambilnya saat jam istirahat tanpa harus mengantre.
-
-### 🧑‍🍳 Pengelola Stand Kantin
-Mendapatkan rekap pesanan lebih awal sehingga persiapan makanan dan jumlah porsi dapat dilakukan dengan lebih teratur.
-
-### 🏫 Pihak Sekolah
-Mendukung lingkungan kantin yang lebih tertib, bersih, tidak berdesakan, dan memanfaatkan teknologi modern.
-
-## ✨ Fitur Utama
-
-### 🏪 Katalog Stand Kantin Digital
-Menampilkan daftar penjual, menu harian, harga, serta ketersediaan stok makanan secara transparan.
-
-### 🕐 Pre-Order Jam Istirahat
-Siswa dapat memilih jadwal pengambilan pesanan:
-- **Istirahat I**
-- **Istirahat II**
-
-### 🔢 PIN / Kode Unik Pengambilan
-Setiap pesanan mendapatkan **kode unik 4 digit**. Siswa cukup menunjukkan atau menyebutkan kode tersebut kepada penjual untuk mengambil pesanan.
-
-### 📊 Dashboard Penjual Kantin
-Penjual dapat memantau pesanan secara real-time dengan status:
-
-`Menunggu → Dimasak → Siap Ambil`
-
-### ⚡ Express Pickup
-Pesanan yang sudah siap dapat langsung diambil melalui konter **Express Pickup**, sehingga siswa tidak perlu mengantre seperti pada proses pembelian biasa.
-
-## 🔄 Alur Pemesanan
-
-```text
-Pilih Stand Kantin
-       ↓
-Pilih Menu & Jam Ambil
-       ↓
-Konfirmasi Pesanan
-       ↓
-Dapatkan Kode Unik 4 Digit
-       ↓
-Pesanan Diproses Penjual
-       ↓
-Status: Siap Ambil
-       ↓
-Express Pickup
-```
-
-## 🎨 Konsep UI/UX
-
-BiteGo menggunakan konsep antarmuka yang modern, sederhana, dan cocok untuk lingkungan sekolah.
-
-- 🌱 **Fresh Mint** — memberikan kesan segar dan ramah.
-- ☀️ **Sunlight Yellow** — memberikan kesan cerah dan energik.
-- 📱 **Responsive Design** — dirancang agar nyaman digunakan melalui perangkat siswa.
-- 3️⃣ **Three-Step Ordering** — proses pemesanan dibuat sederhana:
-  **Pilih Stand → Pilih Menu & Jam Ambil → Dapatkan Kode Pengambilan**
-- 🔄 **Real-Time Order Status** — siswa dapat melihat perkembangan pesanan dari **Menunggu → Dimasak → Siap Diambil**.
-
-## 🛠️ Teknologi yang Digunakan
-
-| Teknologi | Fungsi |
-|---|---|
-| **Laravel 13** | Backend, logika bisnis, transaksi pre-order, dan RESTful API |
-| **Tailwind CSS** | Styling dan pembuatan UI yang responsif |
-| **MySQL** | Penyimpanan data relasional |
-| **GitHub** | Version control dan kolaborasi pengembangan |
-
-## 🗄️ Data yang Dikelola
-
-Sistem menggunakan database relasional untuk menyimpan data seperti:
-
-- Pengguna
-- Stand kantin
-- Menu makanan
-- Ketersediaan stok
-- Pesanan
-- Transaksi
-- Status pesanan
-- Kode unik pengambilan
-
-## 👨‍💻 Tim Pengembang — TechBite
-
-| Nama | Peran |
-|---|---|
-| **Bryan Geraldo** | Project Leader & Backend |
-| **Darren Bagus** | Frontend Developer |
-| **Luis Fabian** | UI/UX Designer |
-| **Oliver Marvel** | UI/UX Designer |
-
-## 🗓️ Timeline Pengembangan
-
-| Minggu | Tahap |
-|---|---|
-| **1–2** | Desain UI/UX Web menggunakan Figma |
-| **3–5** | Backend & Database menggunakan Laravel dan MySQL, termasuk generator kode unik 4 digit |
-| **6–7** | Frontend & Integrasi menggunakan Tailwind CSS |
-| **8** | Testing, finalisasi, dan persiapan demo/presentasi |
-
-## 🚀 Konsep Pengembangan
-
-BiteGo dikembangkan dengan fokus pada tiga hal utama:
-
-**Cepat** — mengurangi waktu antre dan mempercepat proses pengambilan makanan.
-
-**Teratur** — membantu penjual mengetahui jumlah pesanan sebelum jam istirahat.
-
-**Modern** — menghadirkan pengalaman kantin berbasis teknologi melalui sistem pre-order dan status pesanan real-time.
-
-## 📖 Status Proyek
-
-> <img src="https://img.shields.io/badge/STATUS-COMPLETED-2ea44f?style=for-the-badge" alt="Completed">
-
-BiteGo telah menyelesaikan tahap pengembangan sebagai platform **Smart Canteen** berbasis web untuk lingkungan kantin sekolah.
-
-Proyek ini telah melalui tahapan perancangan UI/UX, pengembangan frontend dan backend, integrasi database, serta finalisasi aplikasi.
-
-| Informasi | Detail |
-|---|---|
-| **Project Status** | Completed |
-| **Development Phase** | Finalized |
-| **Project Type** | School Final Project |
+</div>
 
 ---
 
-## ⚙️ Instalasi dan Konfigurasi
+## Tentang Proyek
 
-Ikuti langkah berikut untuk menjalankan BiteGo di lingkungan lokal.
+**Westminster Library Archive** adalah aplikasi perpustakaan berbasis web untuk mengelola koleksi buku, peminjaman, pengembalian, dan pencarian katalog digital. Sistem ini membantu petugas perpustakaan dan pengunjung menemukan informasi dengan cepat, teratur, dan mudah diakses.
 
-### Persyaratan Sistem
+> Dibangun sebagai proyek sekolah untuk mendukung pengelolaan perpustakaan melalui teknologi digital.
 
-Pastikan perangkat sudah memiliki:
+---
 
-- PHP 8.3 atau lebih baru
+## Visi & Tujuan
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Akses Lebih Mudah
+
+Memudahkan pengunjung menelusuri katalog dan memperoleh informasi koleksi buku secara digital.
+
+</td>
+<td width="33%" valign="top">
+
+### Pengelolaan Terstruktur
+
+Membantu petugas mengelola buku, anggota, peminjaman, dan pengembalian dalam satu sistem.
+
+</td>
+<td width="33%" valign="top">
+
+### Arsip Lebih Terorganisasi
+
+Menyediakan pencatatan data dan riwayat transaksi yang tertata untuk mendukung administrasi perpustakaan.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Fitur Utama
+
+| Modul | Deskripsi |
+|:--|:--|
+| 🔎 **Pencarian & Penelusuran** | Menemukan koleksi buku berdasarkan katalog digital. |
+| 📚 **Pengelolaan Koleksi** | Menambah, mengubah, dan mengatur data buku perpustakaan. |
+| 👥 **Pengelolaan Anggota** | Mengelola data pengguna atau anggota perpustakaan. |
+| 🔄 **Peminjaman & Pengembalian** | Mencatat proses peminjaman dan pengembalian buku. |
+| 🕘 **Riwayat Transaksi** | Melihat rekam jejak peminjaman dan pengembalian. |
+| 📊 **Dashboard Admin** | Menyajikan ringkasan data dan aktivitas perpustakaan. |
+
+---
+
+## Pengguna Sistem
+
+- **Pengunjung / Anggota** — mencari koleksi dan melihat informasi buku.
+- **Petugas Perpustakaan** — mengelola koleksi serta transaksi peminjaman dan pengembalian.
+- **Pengurus Perpustakaan** — mengawasi administrasi dan pengelolaan sistem.
+- **Administrator** — mengatur pengguna, data, dan pengoperasian dashboard.
+
+---
+
+## Teknologi
+
+| Lapisan | Teknologi |
+|:--|:--|
+| Backend | Laravel & PHP |
+| Frontend | Blade, Tailwind CSS |
+| Database | MySQL |
+| Build Tool | Vite |
+| Kolaborasi | Git & GitHub |
+
+---
+
+## Alur Sistem
+
+```mermaid
+flowchart LR
+    A[Pengguna] --> B[Pencarian Katalog]
+    B --> C[Detail Buku]
+    C --> D[Peminjaman]
+    D --> E[Pencatatan Admin]
+    E --> F[Riwayat Transaksi]
+    F --> G[Pengembalian]
+```
+
+---
+
+## Persyaratan Sistem
+
+- PHP 8.2 atau lebih baru
 - Composer
 - Node.js dan npm
 - MySQL
 - Git
 
-### 1. Clone Repository
+---
 
-Buka terminal dan jalankan:
+## Instalasi
 
-```bash
-git clone https://github.com/OliverMarvelJonathan/BiteGo.git
-```
-
-Masuk ke direktori proyek:
+### 1. Clone repository
 
 ```bash
-cd BiteGo
+git clone https://github.com/ynesss10/Westminster-Library-Archive.git
+cd Westminster-Library-Archive
 ```
 
-### 2. Install Dependencies
-
-Install seluruh dependencies Laravel:
+### 2. Install dependency
 
 ```bash
 composer install
-```
-
-Install dependencies frontend:
-
-```bash
 npm install
 ```
 
-### 3. Konfigurasi Environment
-
-Salin file `.env.example` menjadi `.env`:
+### 3. Konfigurasi environment
 
 ```bash
 cp .env.example .env
-```
-
-Untuk pengguna Windows, file tersebut juga dapat disalin secara manual melalui File Explorer.
-
-Generate application key:
-
-```bash
 php artisan key:generate
 ```
 
-### 4. Konfigurasi Database
-
-Buat database baru melalui MySQL dengan nama:
+Buat database pada MySQL:
 
 ```sql
-CREATE DATABASE bitego;
+CREATE DATABASE westminster_library;
 ```
 
-Kemudian sesuaikan konfigurasi database pada file `.env`:
+Sesuaikan konfigurasi dalam file `.env`:
 
 ```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=bitego
+DB_DATABASE=westminster_library
 DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Sesuaikan username dan password dengan konfigurasi MySQL pada perangkat masing-masing.
-
-### 5. Migrasi dan Seed Database
-
-Jalankan migrasi untuk membuat tabel database:
+### 4. Migrasi dan seeding database
 
 ```bash
 php artisan migrate
-```
-
-Untuk mengisi database dengan data contoh (demo), jalankan:
-
-```bash
 php artisan db:seed
 ```
 
-### 6. Menjalankan Aplikasi
-
-Jalankan server Laravel:
+### 5. Jalankan aplikasi
 
 ```bash
 php artisan serve
 ```
 
-Kemudian buka terminal baru dan jalankan Vite:
+Pada terminal lain:
 
 ```bash
 npm run dev
 ```
 
-Buka aplikasi melalui browser:
+Buka aplikasi melalui:
 
 ```text
 http://127.0.0.1:8000
@@ -259,131 +180,100 @@ http://127.0.0.1:8000
 
 ---
 
-## 📖 Panduan Penggunaan Aplikasi
-
-BiteGo memiliki dua jenis pengguna utama, yaitu siswa dan penjual kantin.
-
-### 👨‍🎓 Siswa
-
-1. Buka halaman BiteGo melalui browser.
-2. Buat akun melalui halaman Register.
-3. Login menggunakan akun yang telah dibuat.
-4. Pilih stand kantin yang tersedia.
-5. Pilih makanan atau minuman dari katalog menu.
-6. Tambahkan produk ke keranjang.
-7. Lanjutkan ke halaman Checkout.
-8. Lengkapi informasi pemesanan dan pilih jadwal pengambilan.
-9. Konfirmasi pesanan.
-10. Simpan kode unik 4 digit yang diberikan sistem.
-11. Pantau status pesanan melalui halaman pesanan.
-12. Ambil pesanan ketika status sudah Siap Ambil.
-
-### 🧑‍🍳 Penjual Kantin
-
-1. Login menggunakan akun penjual.
-2. Masuk ke Dashboard Penjual.
-3. Lihat daftar pesanan yang masuk.
-4. Perbarui status pesanan sesuai proses persiapan makanan.
-5. Kelola menu makanan dan minuman.
-6. Perbarui informasi menu sesuai ketersediaan produk.
-
----
-
-## 🏗️ Arsitektur Sistem
-
-BiteGo menggunakan pendekatan Model-View-Controller (MVC) dari framework Laravel untuk memisahkan pengelolaan data, logika aplikasi, dan tampilan pengguna.
-
-### Komponen Arsitektur
-
-| Komponen | Teknologi | Tanggung Jawab |
-|---|---|---|
-| Frontend | Blade & Tailwind CSS | Menampilkan antarmuka pengguna |
-| Backend | Laravel 13 | Mengelola logika aplikasi dan pemrosesan pesanan |
-| Database | MySQL | Menyimpan data pengguna, menu, stand, dan pesanan |
-| Build Tool | Vite | Mengelola dan membangun aset frontend |
-| Version Control | Git & GitHub | Mengelola versi kode dan kolaborasi |
-
-### Alur Kerja Sistem
-
-1. Pengguna mengakses aplikasi melalui browser.
-2. Request diterima oleh sistem routing Laravel.
-3. Middleware memeriksa autentikasi dan hak akses pengguna.
-4. Controller memproses permintaan dan menjalankan logika aplikasi.
-5. Model berinteraksi dengan database melalui Eloquent ORM.
-6. Data dikirim kembali untuk ditampilkan melalui halaman aplikasi.
-
-### Struktur Direktori Utama
+## Struktur Direktori
 
 ```text
-BiteGo/
+Westminster-Library-Archive/
 ├── app/
 │   ├── Http/
 │   │   └── Controllers/
 │   └── Models/
-├── bootstrap/
-├── config/
 ├── database/
 │   ├── migrations/
 │   ├── seeders/
 │   └── factories/
-├── public/
 ├── resources/
 │   ├── css/
 │   ├── js/
 │   └── views/
 ├── routes/
 │   └── web.php
-├── storage/
+├── public/
 ├── tests/
 ├── .env.example
-├── artisan
 ├── composer.json
-├── package.json
-└── vite.config.js
+└── package.json
 ```
 
 ---
 
-## 🤝 Kontribusi dan Kolaborasi
+## Tim Pengembang
 
-Pengembangan BiteGo dilakukan secara kolaboratif oleh tim TechBite menggunakan Git dan GitHub.
+| Nama | Peran |
+|:--|:--|
+| **Yones** | Project Leader |
+| **Yones** | Backend Developer |
+| **Davin & Dickson** | Frontend Developer |
+| **Daniel** | UI/UX Designer |
 
-Untuk menjaga keteraturan kode selama pengembangan, berikut alur kontribusi yang digunakan sebagai panduan:
+---
 
-1. Pastikan repository sudah tersedia secara lokal.
-2. Buat branch baru sesuai fitur atau pekerjaan yang dikerjakan.
-3. Lakukan perubahan kode sesuai tanggung jawab masing-masing.
-4. Gunakan commit message yang jelas untuk setiap perubahan.
-5. Push branch ke repository GitHub.
-6. Buat Pull Request (PR) untuk proses pemeriksaan dan penggabungan kode.
+## Status Proyek
 
-Contoh pembuatan branch:
+> **Dalam Pengembangan** — tahun 2026
+
+Proyek ini dikembangkan sebagai proyek sekolah atau akademik dalam tahap pengembangan fitur, pengujian, dan finalisasi.
+
+| Informasi | Detail |
+|:--|:--|
+| Jenis Proyek | Sekolah / Akademik |
+| Status | Dalam Pengembangan |
+| Tahap | Pengembangan dan finalisasi |
+| Tahun | 2026 |
+
+> Informasi ini dapat diperbarui saat proyek selesai dikembangkan atau didokumentasikan dalam tahap final.
+
+---
+
+## Panduan Kontribusi
+
+1. Buat branch baru berdasarkan fitur yang dikerjakan:
 
 ```bash
 git checkout -b feature/nama-fitur
 ```
 
-Contoh commit:
+2. Lakukan perubahan dan gunakan pesan commit yang jelas:
 
 ```bash
 git add .
-git commit -m "feat: add ordering feature"
+git commit -m "feat: add catalog search"
 git push origin feature/nama-fitur
 ```
 
-Setiap anggota tim bertanggung jawab menjaga kualitas kode, berkomunikasi selama proses pengembangan, dan memastikan fitur yang dibuat dapat berjalan dengan baik.
+3. Buka Pull Request dan jelaskan perubahan yang dilakukan.
+
+Contoh prefix commit:
+
+- `feat:` — penambahan fitur
+- `fix:` — perbaikan
+- `docs:` — perubahan dokumentasi
+- `refactor:` — penyempurnaan kode
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
-BiteGo menggunakan lisensi **MIT License**, sesuai deklarasi lisensi pada `composer.json`.
+Proyek ini menggunakan lisensi **MIT License**.
 
-Lisensi ini memberikan izin penggunaan, modifikasi, dan distribusi perangkat lunak sesuai ketentuan MIT License.
+Lisensi memberikan izin untuk menggunakan, memodifikasi, dan mendistribusikan perangkat lunak sesuai ketentuan [MIT License](https://opensource.org/license/mit).
 
-Untuk informasi lebih lanjut mengenai lisensi, silakan lihat dokumentasi [MIT License](https://opensource.org/license/mit).
+---
 
-### 💚 BiteGo
-**Segar. Cepat. Lezat.**
+<div align="center">
 
-*Smart Canteen Experience — Bebas Antre.*
+### Westminster Library Archive
+
+**Melestarikan Arsip, Mempermudah Akses**
+
+</div>
