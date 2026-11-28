@@ -262,13 +262,6 @@ Contoh prefix commit:
 
 ---
 
-## Lisensi
-
-Proyek ini menggunakan lisensi **MIT License**.
-
-Lisensi memberikan izin untuk menggunakan, memodifikasi, dan mendistribusikan perangkat lunak sesuai ketentuan [MIT License](https://opensource.org/license/mit).
-
----
 
 <div align="center">
 
